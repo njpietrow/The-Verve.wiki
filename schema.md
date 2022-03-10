@@ -34,6 +34,22 @@
 
 ----
 
+## `likes` join table
+
+|  column name | data type | details               |
+|:-------------|:----------|:----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null, foreign key |
+| `review_id`  | integer   | not null, foreign key |
+
+* index on `user_id`, unique: true 
+* index on `review_id`, unique: true 
+* `user_id` foreign key referencing `user` table primary key
+* `review_id` foreign key referencing `review` table primary key
+
+----
+
+
 ## `products`
 
 |   column name  | data type |        details        |
