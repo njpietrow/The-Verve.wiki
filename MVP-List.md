@@ -5,12 +5,13 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * Users can use the site without logging in, show login button
 * Users can't use certain features without logging in (leaving a review)
 
-#### 2. Image Hosting
+#### 2. Image Hosting (1 day)
 * Image hosting on AWS S3 to improve performance for cheap
 
 #### 3. Item Listings (4 days)
 * Users can view coffee selections on the product list page
 * Seed database with product details (images and info)
+* Create Sub-category headers to fetch filtered results
 * Create a product detail page
 * Include additional product detail (name, images, sizes)
 
@@ -20,7 +21,7 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * Cart should display items and the subtotal
 * The update cart button updates the inventory and cart subtotal
 
-#### 5. Dank Homepage
+#### 5. Dank Homepage (2 days)
 * Infographics and images
 * Dropdown top navigation
 * button to view account info
@@ -38,7 +39,7 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * Users have a private dashboard of their account
 * User can logout/edit their credentials
 
-#### 9. Search Users (Bonus Feature)
-* Users can search for other users through text to see that user's profile
+#### 9. Search Products (Bonus Feature)
+* Users can search for products using a search bar in the menu.
 
 
