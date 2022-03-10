@@ -4,7 +4,7 @@ Welcome to the The Verve wiki!
 
 <a href="https://njpietrow.github.io/The-Verve/">The Verve Live Link</a>
 
-* MVP LIST
+* <a href="https://njpietrow.github.io/The-Verve/">MVP LIST</a>
 * Schema
 * Sample State
 * Frontend routes and components
