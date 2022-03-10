@@ -1,6 +1,6 @@
 Welcome to the The Verve wiki!
 
-#The Verve Design Documents
+# The Verve Design Documents
 
 <a href="https://njpietrow.github.io/The-Verve/">The Verve Live Link</a>
 
