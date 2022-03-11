@@ -43,7 +43,7 @@
     "currentUserId": 1
   },
   "ui": {
-    "loading": true/false
+    "loading": false
   },
   "errors": {
     "login": ["Incorrect email/password combination"],
