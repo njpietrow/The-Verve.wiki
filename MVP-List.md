@@ -6,7 +6,7 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * Users can't use certain features without logging in (leaving a review)
 
 #### 2. Image Hosting (1 day)
-* Image hosting on AWS S3 to improve performance for cheap
+* Image hosting with 3rd party for better performance
 
 #### 3. Item Listings (4 days)
 * Users can view coffee selections on the product list page
