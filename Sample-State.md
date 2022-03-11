@@ -7,6 +7,7 @@
         "email": "demo@gmail.com"
       }
     },
+
     "carts": {
       "1": {
         "id": 1,
@@ -14,6 +15,7 @@
         "product": [1,3,3,3,6]
       }
     },
+
     "products": {
       "1": {
         "id": 1,
@@ -28,6 +30,7 @@
         "review_id": [1,2,3]
       }
     },
+
     "reviews": {
       "1": {
         "id": 1,
@@ -39,12 +42,15 @@
       }
     }
   },
+
   "session": {
     "currentUserId": 1
   },
+
   "ui": {
     "loading": false
   },
+
   "errors": {
     "login": ["Incorrect email/password combination"],
     "reviewForm": ["Review body cannot be blank"]
