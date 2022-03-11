@@ -39,7 +39,16 @@ state = {
         reviewerId: 1,
         productId: 1
       }
+    },
+   
+    likes: {
+      1: {
+        id: 1,
+        reviewId: 1,
+        userId: 1
+      }
     }
+
   },
 
   session: {
