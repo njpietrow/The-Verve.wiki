@@ -11,8 +11,8 @@
     "carts": {
       "1": {
         "id": 1,
-        "user": 1,
-        "product": [1,3,3,3,6]
+        "userId": 1,
+        "products": [1,3,3,3,6]
       }
     },
 
@@ -21,13 +21,12 @@
         "id": 1,
         "product_name": "NUBIA LOAIZA",
         "ingredients": ["PEAR", "CANDIED ORANGE", "LIME LEAF"],
-        "bag_size": "12.5 OZ.",
+        "bagSize": "12.5 OZ.",
         "grind": "Whole Bean",
         "description": "Designated by a lavender label for March, this month's...",
-        "roast_level": 3,
-        "farm_story": "A first from Finca Santa Fe is Nubia Loaiza's Caturra...",
-        "cart_id": [1],
-        "review_id": [1,2,3]
+        "roastLevel": 3,
+        "farmStory": "A first from Finca Santa Fe is Nubia Loaiza's Caturra...",
+        "reviewIds": [1,2,3]
       }
     },
 
@@ -37,8 +36,8 @@
         "title": "Always Love Verve",
         "body": "Thanks for your great coffee!",
         "stars": 4,
-        "reviewer_id": 1,
-        "product_id": 1
+        "reviewerId": 1,
+        "productId": 1
       }
     }
   },
