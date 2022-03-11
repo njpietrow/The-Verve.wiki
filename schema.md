@@ -56,9 +56,12 @@
 |:---------------|:----------|:----------------------|
 | `id`           | integer   | not null, primary key |
 | `product_name` | string    | not null              |
-| `size`         | integer   | not null              |
-| `colorway`     | string    | not null              |
-| `price`        | integer   | not null              |
+| `ingredients`  | string.   | not null              |
+| `bag_size`     | string    | not null              |
+| `grind`        | string    | not null              |
+| `description`  | text      | not null              |
+| `roast_level`  | integer   | not null              |
+| `farm_story`   | text      | not null              |
 | `cart_id`      | integer   | foreign key, indexed  |
 | `review_id`    | integer   | foreign key, indexed  |
 | `timestamps`   | datetime  | not null              |
