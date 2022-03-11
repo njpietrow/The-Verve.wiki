@@ -19,7 +19,7 @@
         "id": 1,
         "product_name": "NUBIA LOAIZA",
         "ingredients": ["PEAR", "CANDIED ORANGE", "LIME LEAF"],
-        "bag_size": "12.5 OZ",
+        "bag_size": "12.5 oz",
         "grind": "Whole Bean",
         "description": "Designated by a lavender label for March, this month's...",
         "roast_level": 3,
