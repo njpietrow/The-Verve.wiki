@@ -1,4 +1,4 @@
-{
+```{
   "entities": {
     "users": {
       "1": {
@@ -48,4 +48,4 @@
     "login": ["Incorrect email/password combination"],
     "reviewForm": ["Review body cannot be blank"]
   }
-}
+}```
