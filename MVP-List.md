@@ -16,7 +16,6 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * Include additional product detail (name, images, sizes)
 
 #### 4. Reviews and Likes (2 days)
-* Users can view star ratings on products
 * Users can upvote and downvote reviews on products
 * Users can create reviews on products when logged in
 
