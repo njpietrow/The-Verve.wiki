@@ -12,7 +12,7 @@
       1: {
         id: 1,
         userId: 1,
-        products: [1,3,3,3,6]
+        productIds: [1,3,3,3,6]
       }
     },
 
