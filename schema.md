@@ -19,7 +19,7 @@
  
 ---
 
-## `cart items` join table
+## `carts` join table
 
 |  column name | data type | details               |
 |:-------------|:----------|:----------------------|
@@ -41,6 +41,7 @@
 | `id`         | integer   | not null, primary key |
 | `user_id`    | integer   | not null, foreign key |
 | `review_id`  | integer   | not null, foreign key |
+| `dislike`    | boolean   | not null              |
 
 * index on `user_id`, unique: true 
 * index on `review_id`, unique: true 
@@ -63,11 +64,13 @@
 | `roast_level`  | integer   | not null              |
 | `farm_story`   | text      | not null              |
 | `review_id`    | integer   | foreign key, indexed  |
+| `cart_id`      | integer   | foreign key, indexed  |
 | `timestamps`   | datetime  | not null              |
 
 * index on `cart_id`, unique: true 
 * index on `review_id`, unique: true 
 * `review_id` foreign key referencing `reviews` table primary key
+* `cart_id` foreign key referencing `carts` table primary key
 
 ----
 
