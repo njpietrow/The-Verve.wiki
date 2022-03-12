@@ -36,8 +36,9 @@
         title: "Always Love Verve",
         body: "Thanks for your great coffee!",
         stars: 4,
+        productId: 1,
         reviewerId: 1,
-        productId: 1
+        likeCount: 200
       }
     },
    
