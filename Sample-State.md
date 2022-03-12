@@ -1,5 +1,5 @@
 ``` javascript
-state = {
+{
   entities: {
     users: {
       1: {
@@ -48,7 +48,6 @@ state = {
         userId: 1
       }
     }
-
   },
 
   session: {
