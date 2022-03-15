@@ -1,4 +1,4 @@
-> > ## Frontend Routes
+## Frontend Routes
 
 * `/`
   * `Homepage`
@@ -27,8 +27,3 @@
 * `Footer`
   * appears at bottom of page on all routes
   * includes mission statement, company info
-***
-
-***
-> 
-***
