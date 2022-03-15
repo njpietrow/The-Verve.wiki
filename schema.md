@@ -19,7 +19,7 @@
  
 ---
 
-## `cart items` join table
+## `cart_items` join table
 
 |  column name | data type | details               |
 |:-------------|:----------|:----------------------|
