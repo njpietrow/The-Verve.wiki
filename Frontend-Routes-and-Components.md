@@ -1,15 +1,13 @@
-### Frontend Routes
+## Frontend Routes
 
-* `/` 
-* `Homepage`
-
++ `/`
+  + `Homepage`
 + `/account`
   + `Account`    
 + `/account/login`
   + `SessionForm`
 + `/account/register`
   + `SessionForm`
-
 + `/collections`
   + `CoffeeIndex`
     + `CoffeeIndexItem`
@@ -17,7 +15,6 @@
   + `CoffeeShow`
     + `ReviewIndex`
     + `ReviewForm`
-  
 + `/cart`
   + `CartIndex`
     + `CartIndexItem`
