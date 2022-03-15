@@ -17,10 +17,10 @@
 * `PATCH /api/carts` - update a cart | add or remove
 * `DELETE /api/carts/:id` - delete a cart
 
-## `coffees`
-* `GET /api/coffees` - returns all coffees
-* `GET /api/coffees/:id` - returns a single coffee
+## `products`
+* `GET /api/products` - returns all products
+* `GET /api/products/:id` - returns a single product
 
 ## `reviews`
 * `POST /api/reviews` - create a review
-* `GET /api/reviews` - return relevant reviews 
+* `GET /api/reviews` - return relevant reviews and like counts by association
