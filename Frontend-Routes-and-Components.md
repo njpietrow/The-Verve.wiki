@@ -1,7 +1,7 @@
 ## Frontend Routes
 
-+ `/`
-  + `Homepage`
+* `/`
+  * `Homepage`
 + `/account`
   + `Account`    
 + `/account/login`
