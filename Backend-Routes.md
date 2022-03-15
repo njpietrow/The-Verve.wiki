@@ -13,7 +13,7 @@
 ## `cart_items`
 * `GET /api/cart_items/:id` - returns a cart item
 * `POST /api/cart_items` - create a cart item
-* `PATCH /api/cart_items` - update a cart item
+* `PATCH /api/cart_items/:id` - update a cart item
 * `DELETE /api/cart_items/:id` - delete a cart item
 
 ## `products`
