@@ -4,9 +4,9 @@
 	+  `Homepage`
 + `/account`
   + `Account`    
-+ `/account/login`
++ `/login`
   + `SessionForm`
-+ `/account/register`
++ `/register`
   + `SessionForm`
 + `/collections`
   + `CoffeeIndex`
