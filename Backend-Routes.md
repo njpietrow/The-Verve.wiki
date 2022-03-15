@@ -8,14 +8,13 @@
 * `POST /api/users`- create account
 
 ## `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
-
-## `carts`
-* `GET /api/carts/:id` - returns a cart
-* `POST /api/carts` - create a cart 
-* `PATCH /api/carts` - update a cart | add or remove
-* `DELETE /api/carts/:id` - delete a cart
+* `POST /api/session` - create new user session
+* `DELETE /api/session` - delete current user session
+## `cart_items`
+* `GET /api/cart_items/:id` - returns a cart item
+* `POST /api/cart_items` - create a cart item
+* `PATCH /api/cart_items` - update a cart item
+* `DELETE /api/cart_items/:id` - delete a cart item
 
 ## `products`
 * `GET /api/products` - returns all products
