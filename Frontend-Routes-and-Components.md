@@ -1,6 +1,6 @@
 # Frontend Routes
 + `/`
-  + `Homepage`
++ `Homepage`
 
 + `/account`
   + `Account`    
