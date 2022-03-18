@@ -19,8 +19,8 @@
 |  column name | data type | details               |
 |:-------------|:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
-| `user_id`    | integer   | not null, foreign key |
-| `product_id` | integer   | not null, foreign key |
+| `user_id`    | integer   | foreign key, indexed  |
+| `product_id` | integer   | foreign key, indexed  |
 
 * index on `user_id`, unique: true 
 * index on `product_id`, unique: true 
