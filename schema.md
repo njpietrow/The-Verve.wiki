@@ -3,14 +3,14 @@
 |   column name     |   data type |         details       |
 |:------------------|:------------|:----------------------|
 | `id`              | integer     | not null, primary key |
-| `username`        | string      | not null, indexed     |
+| `email`           | string      | not null, indexed     |
 | `password_digest` | string      | not null              |
 | `session_token`   | bigInt      | not null, indexed     |
 | `cart_id`         | integer     | foreign key, indexed  |
 | `review_id`       | integer     | foreign key, indexed  |
 | `timestamps`      | datetime    | not null              |
 
-* index on `username`, unique: true 
+* index on `email`, unique: true 
 * index on `session_token`, unique: true 
 * index on `cart_id`, unique: true 
 * index on `review_id`, unique: true
