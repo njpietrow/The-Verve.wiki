@@ -22,4 +22,4 @@
 
 ## `reviews`
 * `POST /api/reviews` - create a review
-* `GET /api/reviews` - return relevant reviews and like counts by association
+* `GET /api/reviews/:product_id` - return relevant reviews and like counts by association
