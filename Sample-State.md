@@ -19,7 +19,7 @@
     products: {
       1: {
         id: 1,
-        product_name: "NUBIA LOAIZA",
+        productName: "NUBIA LOAIZA",
         ingredients: ["PEAR", "CANDIED ORANGE", "LIME LEAF"],
         bagSize: "12.5 OZ.",
         grind: "Whole Bean",
