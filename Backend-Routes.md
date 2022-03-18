@@ -18,8 +18,4 @@
 
 ## `products`
 * `GET /api/products` - returns all products
-* `GET /api/products/:id` - returns a single product
-
-## `reviews`
-* `POST /api/reviews` - create a review
-* `GET /api/reviews/:product_id` - return relevant reviews and like counts by association
+* `GET /api/products/:id` - returns a single product and relevant reviews and like counts by association
