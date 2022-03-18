@@ -13,7 +13,6 @@
 
 ## `cart_items`
 * `POST /api/cart_items` - create a cart item
-* `PATCH /api/cart_items/:id` - update a cart item
 * `DELETE /api/cart_items/:id` - delete a cart item
 
 ## `products`
