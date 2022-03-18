@@ -22,6 +22,7 @@
 | `quantity`   | integer   | not null              |
 | `user_id`    | integer   | foreign key, indexed  |
 | `product_id` | integer   | foreign key, indexed  |
+| `timestamps` | datetime  | not null              |
 
 * index on `user_id`, unique: true 
 * index on `product_id`, unique: true 
@@ -38,6 +39,7 @@
 | `user_id`    | integer   | foreign key, indexed  |
 | `review_id`  | integer   | foreign key, indexed  |
 | `dislike`    | boolean   | not null              |
+| `timestamps` | datetime  | not null              |
 
 * index on `user_id`, unique: true 
 * index on `review_id`, unique: true 
