@@ -60,7 +60,7 @@
   },
 
   errors: {
-    login: ["Incorrect email/password combination"],
+    session: ["Incorrect email or password"],
     reviewForm: ["Review body cannot be blank"]
   }
 }
