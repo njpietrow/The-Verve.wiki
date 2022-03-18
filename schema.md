@@ -19,6 +19,7 @@
 |  column name | data type | details               |
 |:-------------|:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
+| `quantity`   | integer   | not null              |
 | `user_id`    | integer   | foreign key, indexed  |
 | `product_id` | integer   | foreign key, indexed  |
 
