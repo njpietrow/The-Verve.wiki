@@ -18,3 +18,6 @@
 ## `products`
 * `GET /api/products` - returns all products
 * `GET /api/products/:id` - returns a single product and relevant reviews and like counts by association
+
+## `reviews`
+* `POST /api/reviews/` - create a review
