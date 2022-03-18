@@ -6,13 +6,11 @@
 | `email`           | string      | not null, indexed     |
 | `password_digest` | string      | not null              |
 | `session_token`   | bigInt      | not null, indexed     |
-| `cart_id`         | integer     | foreign key, indexed  |
 | `review_id`       | integer     | foreign key, indexed  |
 | `timestamps`      | datetime    | not null              |
 
 * index on `email`, unique: true 
 * index on `session_token`, unique: true 
-* index on `cart_id`, unique: true 
 * index on `review_id`, unique: true
 * `cart_id` foreign key referencing `carts` table primary key
 * `review_id` foreign key referencing `reviews` table primary key
