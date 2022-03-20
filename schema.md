@@ -4,6 +4,8 @@
 |:------------------|:------------|:----------------------|
 | `id`              | integer     | not null, primary key |
 | `email`           | string      | not null, indexed     |
+| `first_name`      | string      | not null              |
+| `last _name`      | string      | not null              |
 | `password_digest` | string      | not null              |
 | `session_token`   | bigInt      | not null, indexed     |
 | `timestamps`      | datetime    | not null              |
