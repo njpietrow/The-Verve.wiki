@@ -5,7 +5,7 @@
 | `id`              | integer     | not null, primary key |
 | `email`           | string      | not null, indexed     |
 | `first_name`      | string      |                       |
-| `last _name`      | string      |                       |
+| `last_name`       | string      |                       |
 | `password_digest` | string      | not null              |
 | `session_token`   | bigInt      | not null, indexed     |
 | `timestamps`      | datetime    | not null              |
