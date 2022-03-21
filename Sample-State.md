@@ -8,11 +8,14 @@
       }
     },
 
-    carts: {
+    cartItems: {
       1: {
         id: 1,
-        userId: 1,
-        productIds: [1,3,3,3,6]
+        quantity: 3,
+      },
+      2: {
+        id: 2,
+        quantity: 10,
       }
     },
 
