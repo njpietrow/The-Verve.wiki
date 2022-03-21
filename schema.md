@@ -57,7 +57,8 @@
 |:---------------|:----------|:----------------------|
 | `id`           | integer   | not null, primary key |
 | `product_name` | string    | not null              |
-| `ingredients`  | string.   | not null              |
+| `price`        | decimal   | not null              |
+| `ingredients`  | string    | not null              |
 | `bag_size`     | string    | not null              |
 | `grind`        | string    | not null              |
 | `description`  | text      | not null              |
