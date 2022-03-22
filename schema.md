@@ -1,4 +1,4 @@
-## `users`
+## `user`
 
 |   column name     |   data type |         details       |
 |:------------------|:------------|:----------------------|
@@ -16,7 +16,7 @@
  
 ---
 
-## `cart_items` join table
+## `cart_item` join table
 
 |  column name | data type | details               |
 |:-------------|:----------|:----------------------|
@@ -29,11 +29,11 @@
 * index on `user_id`, unique: true 
 * index on `product_id`, unique: true 
 * `user_id` foreign key referencing `user` table primary key
-* `product_id` foreign key referencing `products` table primary key
+* `product_id` foreign key referencing `product` table primary key
 
 ----
 
-## `likes` join table
+## `like` join table
 
 |  column name | data type | details               |
 |:-------------|:----------|:----------------------|
@@ -51,7 +51,7 @@
 ----
 
 
-## `products`
+## `product`
 
 |   column name  | data type |        details        |
 |:---------------|:----------|:----------------------|
@@ -67,7 +67,7 @@
 | `timestamps`   | datetime  | not null              |
 
 ----
-## `categories`
+## `category`
 
 |   column name  | data type |        details        |
 |:---------------|:----------|:----------------------|
@@ -77,7 +77,7 @@
 
 ----
 
-## `product_categories`
+## `product_category`
 
 |   column name  | data type |        details        |
 |:---------------|:----------|:----------------------|
@@ -88,12 +88,12 @@
 
 * index on `product_id`
 * index on `category_id`
-* `product_id` foreign key referencing `products` table primary key
-* `category_id` foreign key referencing `categories` table primary key
+* `product_id` foreign key referencing `product` table primary key
+* `category_id` foreign key referencing `category` table primary key
 
 ----
 
-## `reviews`
+## `review`
 
 |  column name  | data type |        details        |
 |:--------------|:----------|:----------------------|
@@ -108,5 +108,5 @@
 * index on `stars`, unique: true 
 * index on `reviewer_id`, unique: true 
 * index on `product_id`, unique: true 
-* `reviewer_id` foreign key referencing `users` table primary key
-* `product_id` foreign key referencing `products` table primary key
+* `reviewer_id` foreign key referencing `user` table primary key
+* `product_id` foreign key referencing `product` table primary key
