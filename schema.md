@@ -67,6 +67,31 @@
 | `timestamps`   | datetime  | not null              |
 
 ----
+## `categories`
+
+|   column name  | data type |        details        |
+|:---------------|:----------|:----------------------|
+| `id`           | integer   | not null, primary key |
+| `name`         | string    | not null              |
+| `timestamps`   | datetime  | not null              |
+
+----
+
+## `product_categories`
+
+|   column name  | data type |        details        |
+|:---------------|:----------|:----------------------|
+| `id`           | integer   | not null, primary key |
+| `product_id`   | integer   | foreign key, indexed  |
+| `category_id`  | integer   | foreign key, indexed  |
+| `timestamps`   | datetime  | not null              |
+
+* index on `product_id`
+* index on `category_id`
+* `product_id` foreign key referencing `products` table primary key
+* `category_id` foreign key referencing `categories` table primary key
+
+----
 
 ## `reviews`
 
