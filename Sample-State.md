@@ -4,7 +4,9 @@
     users: {
       1: {
         id: 1,
-        email: "demo@gmail.com"
+        email: "demo@gmail.com",
+        firstName: "Nick",
+        lastName: "Pietrow"
       }
     },
 
@@ -23,6 +25,7 @@
       1: {
         id: 1,
         productName: "NUBIA LOAIZA",
+        location: "Colombia"
         ingredients: ["PEAR", "CANDIED ORANGE", "LIME LEAF"],
         bagSize: "12.5 OZ.",
         grind: "Whole Bean",
@@ -59,6 +62,7 @@
   },
 
   ui: {
+    category: "single origin",
     loading: false
   },
 
