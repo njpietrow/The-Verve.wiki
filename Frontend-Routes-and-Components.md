@@ -20,9 +20,9 @@
     + `CartIndexItem`
 
 
-* `TopNavigation` 
+* `Header` 
   * appears at top of page on all routes
-  * includes links to `/cart`, `/account`
+  * includes links to `/cart`, `/account`, and `/`
   * includes nav bar with links to view collections
 * `Footer`
   * appears at bottom of page on all routes
