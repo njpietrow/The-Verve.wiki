@@ -62,7 +62,6 @@
 | `bag_size`     | string    | not null              |
 | `grind`        | string    | not null              |
 | `description`  | text      | not null              |
-| `roast_level`  | integer   | not null              |
 | `farm_story`   | text      | not null              |
 | `timestamps`   | datetime  | not null              |
 
