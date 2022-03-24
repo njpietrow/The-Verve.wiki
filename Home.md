@@ -2,7 +2,7 @@ Welcome to the The Verve wiki!
 
 # The Verve Design Documents
 
-<a href="https://github.com/njpietrow/The-Verve/wiki/mvp-list">The Verve Live Link</a>
+<a href="https://the-verve.herokuapp.com/#/">The Verve Live Link</a>
 
 * <a href="https://github.com/njpietrow/The-Verve/wiki/MVP-List">MVP LIST</a>
 * <a href="https://github.com/njpietrow/The-Verve/wiki/Schema">Schema</a>
