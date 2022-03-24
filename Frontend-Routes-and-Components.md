@@ -9,10 +9,10 @@
 + `/register`
   + `SessionForm`
 + `/collections`
-  + `CoffeeIndex`
-    + `CoffeeIndexItem`
+  + `ProductIndex`
+    + `ProductIndexItem`
 + `/collections/:id`
-  + `CoffeeShow`
+  + `ProductShow`
     + `ReviewIndex`
     + `ReviewForm`
 + `/cart`
