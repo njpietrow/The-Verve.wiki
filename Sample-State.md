@@ -24,13 +24,15 @@
     products: {
       1: {
         id: 1,
+        type: "coffee"
         productName: "NUBIA LOAIZA",
         location: "Colombia"
-        ingredients: ["PEAR", "CANDIED ORANGE", "LIME LEAF"],
+        ingredients: "PEAR - CANDIED ORANGE - LIME LEAF",
         bagSize: "12.5 OZ.",
         grind: "Whole Bean",
         description: "Designated by a lavender label for March, this month's...",
-        roastLevel: 3,
+        photoUrl: "aws.prod_image_3.webp",
+        roastPhotoUrl: "aws.image_roast_level_3.webp",
         farmStory: "A first from Finca Santa Fe is Nubia Loaiza's Caturra...",
         reviewIds: [1,2,3]
       }
@@ -63,6 +65,7 @@
 
   ui: {
     category: "single origin",
+    cartModal: true,
     loading: false
   },
 
