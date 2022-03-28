@@ -30,9 +30,9 @@
     products: {
       1: {
         id: 1,
-        type: "coffee"
+        type: "coffee",
         productName: "NUBIA LOAIZA",
-        location: "Colombia"
+        location: "Colombia",
         ingredients: "PEAR - CANDIED ORANGE - LIME LEAF",
         bagSize: "12.5 OZ.",
         grind: "Whole Bean",
