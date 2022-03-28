@@ -25,21 +25,6 @@
         photoUrl: "aws.prod_image_3.webp",
         roastPhotoUrl: "aws.image_roast_level_3.webp",
         reviewIds: [1,2,3]
-      },
-      1-1 Kilo-Drip / Medium: {
-        id: 1,
-        bagSize: "1 Kilo",
-        grind: "Drip / Medium",
-        price: 60,
-        quantity: 10,
-        type: "coffee",
-        productName: "NUBIA LOAIZA",
-        location: "Colombia",
-        ingredients: "PEAR - CANDIED ORANGE - LIME LEAF",
-        description: "Designated by a lavender label for March, this month's...",
-        photoUrl: "aws.prod_image_3.webp",
-        roastPhotoUrl: "aws.image_roast_level_3.webp",
-        reviewIds: [1,2,3]
       }
     },
 
