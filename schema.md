@@ -91,7 +91,7 @@
 
 ----
 
-## `review`
+## `reviews`
 
 |  column name  | data type |        details        |
 |:--------------|:----------|:----------------------|
