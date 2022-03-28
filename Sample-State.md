@@ -11,7 +11,7 @@
     },
 
     cartItems: {
-      1-1 Kilo-Drip / Medium: {
+      1-1 Kilo-Whole Bean: {
         id: 1,
         bagSize: "1 Kilo",
         grind: "Whole Bean",
