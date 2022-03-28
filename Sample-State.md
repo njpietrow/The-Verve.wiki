@@ -11,12 +11,18 @@
     },
 
     cartItems: {
-      1: {
+      1-12.5 oz.-Whole Bean: {
         id: 1,
+        bagSize: "12.5 oz.",
+        grind: "Whole Bean",
+        price: 22.00,
         quantity: 3,
       },
-      2: {
-        id: 2,
+      1-1 Kilo-Drip / Medium: {
+        id: 1,
+        bagSize: "1 Kilo,
+        grind: "Drip / Medium",
+        price: 60,
         quantity: 10,
       }
     },
@@ -33,7 +39,6 @@
         description: "Designated by a lavender label for March, this month's...",
         photoUrl: "aws.prod_image_3.webp",
         roastPhotoUrl: "aws.image_roast_level_3.webp",
-        farmStory: "A first from Finca Santa Fe is Nubia Loaiza's Caturra...",
         reviewIds: [1,2,3]
       }
     },
