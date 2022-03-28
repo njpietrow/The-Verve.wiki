@@ -20,7 +20,7 @@
       },
       1-1 Kilo-Drip / Medium: {
         id: 1,
-        bagSize: "1 Kilo,
+        bagSize: "1 Kilo",
         grind: "Drip / Medium",
         price: 60,
         quantity: 10,
