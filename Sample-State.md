@@ -11,7 +11,7 @@
     },
 
     cartItems: {
-      1-12.5 oz.-whole Bean: {
+      1-12.5 oz.-Whole Bean: {
         id: 1,
         bagSize: "12.5 oz.",
         grind: "Whole Bean",
