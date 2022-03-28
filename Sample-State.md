@@ -11,9 +11,9 @@
     },
 
     cartItems: {
-      1-12.5 oz.-Drip / Medium: {
+      1-1 Kilo-Drip / Medium: {
         id: 1,
-        bagSize: "12.5 oz.",
+        bagSize: "1 Kilo",
         grind: "Whole Bean",
         price: 22.00,
         quantity: 3,     
