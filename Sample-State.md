@@ -69,9 +69,8 @@
   },
 
   ui: {
-    category: "single origin",
-    cartModal: true,
-    loading: false
+    category: "single-origin",
+    cartModal: true
   },
 
   errors: {
