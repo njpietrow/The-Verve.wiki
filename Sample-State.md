@@ -40,6 +40,7 @@
         description: "Designated by a lavender label for March, this month's...",
         photoUrl: "aws.prod_image_3.webp",
         roastPhotoUrl: "aws.image_roast_level_3.webp",
+        avgRating: 4.5,
         reviewIds: [1,2,3]
       }
     },
@@ -52,17 +53,9 @@
         stars: 4,
         productId: 1,
         reviewerId: 1,
-        likeCount: 200
+        likeCount: 8
       }
     },
-   
-    likes: {
-      1: {
-        id: 1,
-        reviewId: 1,
-        userId: 1
-      }
-    }
   },
 
   session: {
@@ -76,7 +69,8 @@
 
   errors: {
     session: ["Incorrect email or password"],
-    reviewForm: ["Review body cannot be blank"]
+    reviews: ["Review body cannot be blank"],
+    likes: ["Account has already voted on this review"]
   }
 }
 ```
