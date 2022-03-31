@@ -25,11 +25,11 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * Cart should display items and the subtotal
 * The update cart button updates the inventory and cart subtotal
 
-#### 6. Dank Homepage (2 days)
+#### 6. Dank Homepage (2 days) ✔
 * Infographics and images
-* Dropdown top navigation ✔
-* button to view account info ✔
-* button to view cart info ✔
+* Dropdown top navigation 
+* button to view account info 
+* button to view cart info 
 
 #### 7. Hosting on Heroku (0.5 Days) ✔
 * functionality is as expected when deployed
@@ -43,7 +43,7 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * Users have a private dashboard of their account
 * User can logout/edit their credentials
 
-#### 10. Search Products (Bonus Feature)
+#### 10. Search Products (Bonus Feature) ✔
 * Users can search for products using a search bar in the menu.
 
 
