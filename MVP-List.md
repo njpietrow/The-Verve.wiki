@@ -39,9 +39,8 @@ The Verve, a clone of the Verve Coffee Roasters website, is an e-commerce websit
 * layers of the tech stack used
 * interesting and explanatory code snippets
 
-#### 9. Dashboard and Profile (Bonus) 
+#### 9. Dashboard and Profile (Bonus) ✔
 * Users have a private dashboard of their account
-* User can logout/edit their credentials
 
 #### 10. Search Products (Bonus Feature) ✔
 * Users can search for products using a search bar in the menu.
